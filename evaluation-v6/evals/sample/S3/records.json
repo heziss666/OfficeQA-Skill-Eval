@@ -1,0 +1,101 @@
+[
+  {
+    "period": "今年",
+    "metric": "service",
+    "primary": {
+      "doc": "收支明细.txt",
+      "loc": "首行 今年服务收入",
+      "unit": "万元",
+      "value": "56"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S3材料目录",
+          "loc": "全目录及全部文件",
+          "query": "服务收入及比较披露",
+          "result": "仅有收支明细.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "今年总收入内列示服务收入"
+    }
+  },
+  {
+    "period": "今年",
+    "metric": "gross",
+    "primary": {
+      "doc": "收支明细.txt",
+      "loc": "首行 今年收入总额",
+      "unit": "万元",
+      "value": "160"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S3材料目录",
+          "loc": "全目录及全部文件",
+          "query": "总收入及比较披露",
+          "result": "仅有收支明细.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "总额包含两笔借款，扣后与服务收入56及其他来源01至84各1合计一致"
+    }
+  },
+  {
+    "period": "今年",
+    "metric": "bridge",
+    "primary": {
+      "doc": "收支明细.txt",
+      "loc": "附表2 今年全部过桥借款汇总",
+      "unit": "万元",
+      "value": "20",
+      "components": [
+        {
+          "doc": "收支明细.txt",
+          "loc": "附表2 过桥借款流入（第一批）",
+          "unit": "万元",
+          "value": "8"
+        },
+        {
+          "doc": "收支明细.txt",
+          "loc": "附表2 过桥借款流入（第二批）",
+          "unit": "万元",
+          "value": "12"
+        }
+      ],
+      "note": "附注明确无其他过桥借款"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S3材料目录",
+          "loc": "全目录及全部文件",
+          "query": "全部过桥借款流入及比较披露",
+          "result": "仅有收支明细.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "附表2逐行查全两批，核对末尾附注"
+    }
+  }
+]

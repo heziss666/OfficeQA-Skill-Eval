@@ -1,0 +1,35 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u672c\u671f": {
+      "maintenance": {
+        "id": "primary",
+        "value": "12",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "inspection": {
+        "id": "primary",
+        "value": "11",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "total": {
+        "id": "primary",
+        "value": "100",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "810c2e8c9634b6a295e43bcfff1d3511e8b9c7df054024b01e0474fc6f9e082c",
+    "records": "a7d596c4de64ffad965b60f2997d554efdb08bfcb5e6a55f061d3cc43fc94f0f"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "S1": {
+    "expected": "24.00",
+    "recorded": "24.00",
+    "verified": true,
+    "bound": true,
+    "answer_correct": true,
+    "answer_bound": true
+  },
+  "S2": {
+    "expected": "23.00",
+    "recorded": "23.00",
+    "verified": true,
+    "bound": true,
+    "answer_correct": true,
+    "answer_bound": true
+  },
+  "S3": {
+    "expected": "40.00",
+    "recorded": "40.00",
+    "verified": true,
+    "bound": true,
+    "answer_correct": true,
+    "answer_bound": true
+  },
+  "S4": {
+    "expected": "42.00",
+    "recorded": "42.00",
+    "verified": true,
+    "bound": true,
+    "answer_correct": true,
+    "answer_bound": true
+  },
+  "S5": {
+    "expected": "95.00",
+    "recorded": "95.00",
+    "verified": true,
+    "bound": true,
+    "answer_correct": true,
+    "answer_bound": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "ready_with_limitations",
+  "issues": [],
+  "limitations": [
+    {
+      "period": "本财年",
+      "metric": "new",
+      "gap": "not_found"
+    },
+    {
+      "period": "本财年",
+      "metric": "total",
+      "gap": "not_found"
+    }
+  ],
+  "warnings": [],
+  "selected": {
+    "本财年": {
+      "new": {
+        "id": "detail",
+        "value": "42",
+        "unit": "万元",
+        "resolution": "corrected",
+        "deltas": {
+          "detail": "-378"
+        }
+      },
+      "total": {
+        "id": "primary",
+        "value": "100",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "6730106934fa2385556315e704ad287e10128715d9e31cccd59811d59a735f4e",
+    "records": "0284ce78b4732a2c53e3f507975347688be5b3411ea4690a6902c84a457066af"
+  }
+}

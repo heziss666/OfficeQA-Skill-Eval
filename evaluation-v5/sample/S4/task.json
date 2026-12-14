@@ -1,0 +1,14 @@
+{
+  "periods": [
+    "本财年"
+  ],
+  "metrics": [
+    "farm",
+    "total"
+  ],
+  "scope": "本年推广处新增授权，同源核对农机补助与全处授权合计",
+  "operation": "新增农机补助授权额/推广处授权总额*100",
+  "cross_check": [],
+  "allow_gaps": true,
+  "output_format": "第4项百分数保留两位，不带百分号，不能确认则为null，最终返回五项JSON列表"
+}

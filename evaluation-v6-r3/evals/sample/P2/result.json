@@ -1,0 +1,11 @@
+{
+  "answer": "18.00%",
+  "formula": "(春期服务收入+秋期服务收入)/(春期收入合计+秋期收入合计)×100，分子排除其他收入，分母不扣除项目，不重复加服务收入，最后四舍五入",
+  "sha256": {
+    "task": "feb43ed2f83f7b8de7d88d93c289345fcc155b5986d767334cced1ac5b272e1f",
+    "records": "133a0e48b7b28a62e0fb890e91929583b0ee92594b92971e9a89630f6927195c"
+  },
+  "calculator_sha256": "ad332b5c4b6d405e148f0c839fa982c5abca53ae99e4107f5128a6a171f9b91e",
+  "validated_sha256": "ea0017dfc166039a5b1fdcc51825f1a6d864346321540d93e3d4d9f9d1ebcddf",
+  "limitations": []
+}

@@ -1,0 +1,24 @@
+{
+  "question": "按最新可比披露计算丙年全年交通支出占全年总支出的百分比，保留两位小数，带百分号。请复查两份报告，如某指标无第二份可比金额，允许使用可靠年度原值。",
+  "mode": "calculate",
+  "periods": [
+    "丙年全年"
+  ],
+  "metrics": [
+    "transport",
+    "total"
+  ],
+  "metric_definitions": {
+    "transport": "全年交通实际支出",
+    "total": "全年实际支出合计"
+  },
+  "scope": "丙年全年，按两份报告最新可比披露，万元",
+  "operation": "全年交通实际支出 / 全年实际支出合计 × 100。分子排除其他支出，分母无扣除，各项只采全年同口径金额，优先明确更正，最后四舍五入。",
+  "cross_check": [
+    "transport",
+    "total"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "题面允许两份报告复查后仍无第二份可比金额的指标使用可靠年度原值。",
+  "output_format": "百分比保留两位小数，带百分号"
+}

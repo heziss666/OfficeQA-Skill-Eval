@@ -1,0 +1,63 @@
+{
+  "status": "ready_with_limitations",
+  "issues": [],
+  "limitations": [
+    {
+      "period": "本期",
+      "metric": "expense",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "receipt",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "paid",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "received",
+      "gap": "not_found"
+    }
+  ],
+  "warnings": [],
+  "selected": {
+    "本期": {
+      "expense": {
+        "id": "primary",
+        "value": "180",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "receipt": {
+        "id": "primary",
+        "value": "200",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "paid": {
+        "id": "primary",
+        "value": "28",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "received": {
+        "id": "primary",
+        "value": "40",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "2c3443e990dff542fa51a5ecc9f3ece39ee97ce96c2e0d80345391a4dc65b718",
+    "records": "bfdd2b99e1c9a3dd65cc75b3b484203f001e92fbceed3d7795c5f4e6fb90f127"
+  }
+}

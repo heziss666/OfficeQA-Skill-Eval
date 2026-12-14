@@ -1,0 +1,44 @@
+[
+  {
+    "period": "甲财年",
+    "metric": "training",
+    "primary": {
+      "doc": "甲年.txt",
+      "loc": "第2页 预算内支出 甲财年全年 培训",
+      "value": "20",
+      "unit": "万元"
+    },
+    "selected_id": "followup",
+    "followup": {
+      "doc": "乙年.txt",
+      "loc": "第3页 预算内支出表 甲财年全年 培训",
+      "value": "24",
+      "unit": "万元",
+      "status": "found",
+      "marker": "*",
+      "note": "第5页 * 甲年培训费用中有4万元原计入材料，现更正。范围未变。"
+    },
+    "resolution": {
+      "type": "corrected",
+      "reason": "第5页 * 甲年培训费用中有4万元原计入材料，现更正。范围未变。"
+    }
+  },
+  {
+    "period": "甲财年",
+    "metric": "total",
+    "primary": {
+      "doc": "甲年.txt",
+      "loc": "第2页 预算内支出 甲财年全年 合计",
+      "value": "100",
+      "unit": "万元"
+    },
+    "selected_id": "followup",
+    "followup": {
+      "doc": "乙年.txt",
+      "loc": "第3页 预算内支出表 甲财年全年 合计",
+      "value": "100",
+      "unit": "万元",
+      "status": "found"
+    }
+  }
+]

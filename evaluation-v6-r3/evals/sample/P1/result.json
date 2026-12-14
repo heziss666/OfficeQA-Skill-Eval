@@ -1,0 +1,11 @@
+{
+  "answer": "23.40",
+  "formula": "直接取原表本年实际支出，排除预算，不换算",
+  "sha256": {
+    "task": "94af1ed9f2276b910828687a47bff16787adf50fc63c47c705d72198f32da584",
+    "records": "34805b17fedc666b830c813f7e7bc41ba87d10b60cd8d898d38a20b9186f0a11"
+  },
+  "calculator_sha256": null,
+  "validated_sha256": "2425c773186b2b0a533628872a8e131d83e81dcfd280c08ee2bc7a55daf41079",
+  "limitations": []
+}

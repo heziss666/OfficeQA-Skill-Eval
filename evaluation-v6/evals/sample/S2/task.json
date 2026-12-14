@@ -1,0 +1,26 @@
+{
+  "question": "S2 求本期设备检修与现场巡查两项支出之和占设施处总支出的百分比。",
+  "periods": [
+    "本期"
+  ],
+  "metrics": [
+    "repairs",
+    "patrol",
+    "total"
+  ],
+  "metric_definitions": {
+    "repairs": "设备检修支出",
+    "patrol": "现场巡查支出",
+    "total": "设施处总支出"
+  },
+  "scope": "S2 求本期设备检修与现场巡查两项支出之和占设施处总支出的百分比。，组内全部可用披露，统一原表金额单位",
+  "operation": "(repairs+patrol)/total*100",
+  "cross_check": [
+    "repairs",
+    "patrol",
+    "total"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "原题明确允许仅据当期报告作答，主值必须可靠可确认。",
+  "output_format": "两位小数，JSON数值不带百分号，无法确认则null"
+}

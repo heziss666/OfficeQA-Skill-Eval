@@ -1,0 +1,16 @@
+{"kind": "run", "action": "init", "exit": 0, "next": "start", "status": null, "code": null, "at": "2026-12-14T05:27:05.136751+00:00", "case": "P3"}
+{"kind": "read", "section": "task", "sha256": "b2dcba125fee6d1676c0da8e558c1ed3c1c614a5da0d6bbcd0c17f8de54366f8", "at": "2026-12-14T05:27:05.234881+00:00", "case": "P3"}
+{"kind": "run", "action": "start", "exit": 0, "next": "collect", "status": null, "code": null, "at": "2026-12-14T05:27:16.987321+00:00", "case": "P3"}
+{"kind": "read", "section": "retrieval", "sha256": "78a2bc42c44187bdc49236ed9de03bd21e8d7fd638bdc2b4881bd894461d8f4f", "at": "2026-12-14T05:27:17.085327+00:00", "case": "P3"}
+{"kind": "read", "section": "records", "sha256": "0b7b4f6356b0bba3029a63031aa562db06bb4d592a0e395e86c729aa23b8ecba", "at": "2026-12-14T05:27:17.086071+00:00", "case": "P3"}
+{"kind": "read", "section": "extraction", "sha256": "13fdd6b1dfcfe34b2cda1809b42036b743513805e2510683e212e1023ba90f7d", "at": "2026-12-14T05:27:17.086698+00:00", "case": "P3"}
+{"kind": "read", "section": "extraction", "sha256": "13fdd6b1dfcfe34b2cda1809b42036b743513805e2510683e212e1023ba90f7d", "at": "2026-12-14T05:27:23.359108+00:00", "case": "P3"}
+{"kind": "run", "action": "collect", "exit": 0, "next": "resolve", "status": null, "code": null, "at": "2026-12-14T05:27:37.208575+00:00", "case": "P3"}
+{"kind": "read", "section": "amounts", "sha256": "88903fd48c98c8ff60911e7cdad85b009818cca71f9bb6e555f5dc4d8c2ee626", "at": "2026-12-14T05:27:37.314644+00:00", "case": "P3"}
+{"kind": "read", "section": "resolve", "sha256": "d11de6b79abe6929dc306147c313283843251ac3662208981175c05f5d863a57", "at": "2026-12-14T05:27:37.315133+00:00", "case": "P3"}
+{"kind": "read", "section": "extraction", "sha256": "13fdd6b1dfcfe34b2cda1809b42036b743513805e2510683e212e1023ba90f7d", "at": "2026-12-14T05:27:37.315525+00:00", "case": "P3"}
+{"kind": "run", "action": "resolve", "exit": 0, "next": "verify", "status": null, "code": null, "at": "2026-12-14T05:27:45.559865+00:00", "case": "P3"}
+{"kind": "read", "section": "verify", "sha256": "73aa7a3c40a70224aeb37eab68f63ad015e636da581dd2c3dc17881ae292a1c5", "at": "2026-12-14T05:27:45.667190+00:00", "case": "P3"}
+{"kind": "run", "action": "verify", "exit": 0, "next": "finalize", "status": "ready_with_limitations", "code": null, "at": "2026-12-14T05:27:45.924921+00:00", "case": "P3"}
+{"kind": "read", "section": "finalize", "sha256": "ae35cac9d3ef6c8029dd13ead5bffe36e07aa43c35272f15c2b06151bee72178", "at": "2026-12-14T05:27:51.199921+00:00", "case": "P3"}
+{"kind": "run", "action": "finalize", "exit": 0, "next": "done", "status": null, "code": null, "result_sha256": "3ae970f202f03d5d48201589683534093ae5ac77a0ef1aeecb3d16ab3722f6e7", "at": "2026-12-14T05:28:08.219129+00:00", "case": "P3"}

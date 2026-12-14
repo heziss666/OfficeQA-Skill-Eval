@@ -1,0 +1,53 @@
+{
+  "sha256": {
+    "task": "8be145d50aeb82bcca2eec58407b5996d8963255da8384198593de8eb30b6035",
+    "records": "9e012db1e967c1e444a865e7a1b3998ba35c5b6f23e9a0ba9925da99cd8fddc6"
+  },
+  "selected": {
+    "farm": {
+      "id": "note",
+      "value": "42",
+      "unit": "万元",
+      "resolution": "corrected",
+      "deltas": {
+        "note": "-378",
+        "balance": "-378"
+      }
+    },
+    "total": {
+      "id": "primary",
+      "value": "100",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    }
+  },
+  "answer": "42.00",
+  "confirmed": {
+    "check": {
+      "doc": "主表.txt",
+      "loc": "第9页 推广处合计减示范工程 新增授权",
+      "value": "42",
+      "unit": "万元",
+      "components": [
+        {
+          "doc": "主表.txt",
+          "loc": "第9页 推广处合计 新增授权",
+          "value": "100",
+          "unit": "万元"
+        },
+        {
+          "doc": "主表.txt",
+          "loc": "第9页 示范工程 新增授权",
+          "value": "-58",
+          "unit": "万元",
+          "raw": "58"
+        }
+      ],
+      "note": "同页页眉：推广处包含且仅包含以上两个项目。* 说明见第13页。"
+    },
+    "transfer": "第13页 * 农机补助授权由专项拨款20和追加22组成，本期调入9仅作转拨列示。"
+  },
+  "pending": [],
+  "next_source": null
+}

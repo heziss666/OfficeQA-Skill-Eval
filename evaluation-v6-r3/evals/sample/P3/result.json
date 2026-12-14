@@ -1,0 +1,17 @@
+{
+  "answer": "35.00%",
+  "formula": "全年交通实际支出 / 全年实际支出合计 × 100。分子排除其他支出，分母无扣除，各项只采全年同口径金额，优先明确更正，最后四舍五入。",
+  "sha256": {
+    "task": "89aedac6a4180d832712575cd4aefe48832553e95431842c8d4013f485a1c141",
+    "records": "07b44858888bce0e5b75b5440420fc4a80a0633593d8c205f97a9bdbece57b56"
+  },
+  "calculator_sha256": "037418fcdfb38bdbae9bf1230025fac434429acb7fca6b164f11407038fe6ca4",
+  "validated_sha256": "99f83f581c66af0310d32571d762c5afe2a23c53cca5d2dd5a7969a5d4e4f536",
+  "limitations": [
+    {
+      "period": "丙年全年",
+      "metric": "total",
+      "gap": "incomparable"
+    }
+  ]
+}

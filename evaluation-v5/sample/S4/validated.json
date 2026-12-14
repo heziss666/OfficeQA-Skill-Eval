@@ -1,0 +1,31 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u672c\u8d22\u5e74": {
+      "farm": {
+        "id": "note",
+        "value": "42",
+        "unit": "\u4e07\u5143",
+        "resolution": "corrected",
+        "deltas": {
+          "note": "-378",
+          "balance": "-378"
+        }
+      },
+      "total": {
+        "id": "primary",
+        "value": "100",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "8be145d50aeb82bcca2eec58407b5996d8963255da8384198593de8eb30b6035",
+    "records": "9e012db1e967c1e444a865e7a1b3998ba35c5b6f23e9a0ba9925da99cd8fddc6"
+  }
+}

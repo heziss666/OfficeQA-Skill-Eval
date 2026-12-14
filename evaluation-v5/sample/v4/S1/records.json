@@ -1,0 +1,76 @@
+[
+  {
+    "period": "甲财年",
+    "metric": "培训支出",
+    "primary": {
+      "doc": "S1/甲年.txt",
+      "loc": "第2页 甲财年全年预算内支出 培训",
+      "value": "20",
+      "unit": "万元"
+    },
+    "selected_id": "followup",
+    "followup": {
+      "doc": "S1/乙年.txt",
+      "loc": "第3页 预算内支出表 培训 甲财年全年",
+      "value": "24",
+      "unit": "万元",
+      "status": "found",
+      "marker": "*",
+      "note": "第5页 * 甲年培训费用中有4万元原计入材料，现更正。范围未变。"
+    },
+    "alternatives": {
+      "merged": {
+        "doc": "S1/甲年.txt",
+        "loc": "第1页 含外部协作 合并支出 培训",
+        "value": "30",
+        "unit": "万元"
+      },
+      "partial": {
+        "doc": "S1/乙年.txt",
+        "loc": "第3页 预算内支出表 培训 去年同期9个月",
+        "value": "15",
+        "unit": "万元"
+      }
+    },
+    "resolution": {
+      "type": "corrected",
+      "reason": "采用乙年甲财年预算内全年列，排除合并范围与九个月列。第5页说明培训从材料转回4万元，全年总额不变。"
+    }
+  },
+  {
+    "period": "甲财年",
+    "metric": "总支出",
+    "primary": {
+      "doc": "S1/甲年.txt",
+      "loc": "第2页 甲财年全年预算内支出 合计",
+      "value": "100",
+      "unit": "万元"
+    },
+    "selected_id": "followup",
+    "followup": {
+      "doc": "S1/乙年.txt",
+      "loc": "第3页 预算内支出表 合计 甲财年全年",
+      "value": "100",
+      "unit": "万元",
+      "status": "found"
+    },
+    "alternatives": {
+      "merged": {
+        "doc": "S1/甲年.txt",
+        "loc": "第1页 含外部协作 合并支出 合计",
+        "value": "160",
+        "unit": "万元"
+      },
+      "partial": {
+        "doc": "S1/乙年.txt",
+        "loc": "第3页 预算内支出表 合计 去年同期9个月",
+        "value": "76",
+        "unit": "万元"
+      }
+    },
+    "resolution": {
+      "type": "scope",
+      "reason": "采用乙年甲财年预算内全年列，排除合并范围与九个月列。第5页说明培训从材料转回4万元，全年总额不变。"
+    }
+  }
+]

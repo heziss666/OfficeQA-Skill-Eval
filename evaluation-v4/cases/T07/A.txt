@@ -1,0 +1,9 @@
+星河项目 第1页 表1 甲年度预算内支出（万元）
+<table><tr><th rowspan="2">项目</th><th colspan="2">甲年度</th></tr>
+<tr><th>计划</th><th>全年决算</th></tr>
+<tr><td>[A1] 设备</td><td>115</td><td>120</td></tr>
+<tr><td>其中<br>监测仪器</td><td>50</td><td>48</td></tr></table>
+第2页 表1（续）甲年度预算内支出（万元）
+<table><tr><th>项目</th><th>全年决算</th><th>计划</th></tr>
+<tr><td>其他</td><td>280</td><td>260</td></tr>
+<tr><td>[A2] 合计</td><td>400</td><td>375</td></tr></table>

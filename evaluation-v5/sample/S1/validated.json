@@ -1,0 +1,30 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u7532\u8d22\u5e74": {
+      "training": {
+        "id": "followup",
+        "value": "24",
+        "unit": "\u4e07\u5143",
+        "resolution": "corrected",
+        "deltas": {
+          "followup": "4"
+        }
+      },
+      "total": {
+        "id": "followup",
+        "value": "100",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "743d2da665ebceea4ab853103f396d7eaa2deaa22bbe35f7e8ab404dca2b7193",
+    "records": "242ee5fbc612fcd188a37d0b0b2a392755253234df729183cc16d6c12a7e9fc5"
+  }
+}

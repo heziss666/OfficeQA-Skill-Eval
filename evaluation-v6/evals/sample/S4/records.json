@@ -1,0 +1,91 @@
+[
+  {
+    "period": "本财年",
+    "metric": "new",
+    "primary": {
+      "doc": "主表.txt",
+      "loc": "p9 推广处本财年新增授权 农机补助",
+      "unit": "万元",
+      "value": "420",
+      "marker": "*",
+      "note": "p13 专项20追加22，调入9另列",
+      "checks": [
+        {
+          "trigger": "420超过合计",
+          "method": "脚注与合计扣除唯一其他项目",
+          "loc": "p9、13",
+          "observed": "420与100冲突，20+22等于100-58",
+          "conclusion": "按42，9为转拨",
+          "status": "resolved"
+        }
+      ]
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S4材料目录",
+          "loc": "全目录及全部文件",
+          "query": "农机补助新增授权额及比较披露",
+          "result": "仅有主表.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {
+      "detail": {
+        "doc": "主表.txt",
+        "loc": "p13 农机补助授权组成合计",
+        "unit": "万元",
+        "value": "42",
+        "components": [
+          {
+            "doc": "主表.txt",
+            "loc": "p13 专项拨款",
+            "unit": "万元",
+            "value": "20"
+          },
+          {
+            "doc": "主表.txt",
+            "loc": "p13 追加",
+            "unit": "万元",
+            "value": "22"
+          }
+        ]
+      }
+    },
+    "selected_id": "detail",
+    "resolution": {
+      "type": "corrected",
+      "reason": "录入值420不成立，脚注20+22与仅两个项目的100-58一致，转拨另列"
+    }
+  },
+  {
+    "period": "本财年",
+    "metric": "total",
+    "primary": {
+      "doc": "主表.txt",
+      "loc": "p9 推广处本财年新增授权 推广处合计",
+      "unit": "万元",
+      "value": "100"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S4材料目录",
+          "loc": "全目录及全部文件",
+          "query": "推广处授权总额及比较披露",
+          "result": "仅有主表.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "新增授权列全处合计，示范工程58与农机授权组成合计相符"
+    }
+  }
+]

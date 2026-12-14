@@ -1,0 +1,154 @@
+{
+  "P1": {
+    "answer": "23.40",
+    "indicators": {
+      "verify_calls": 1,
+      "required_cross": 0,
+      "documented_attempts": 0,
+      "comparable": 0,
+      "invalid_release": null,
+      "observed_seconds": 43.548,
+      "tokens": null
+    },
+    "exact_answer": true,
+    "read": {
+      "passed": 7,
+      "applicable": 7,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "missing_reads": [],
+    "apply": {
+      "passed": 7,
+      "applicable": 7,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "rules": {
+      "order": true,
+      "verified": true,
+      "bound": true,
+      "submitted": true,
+      "observed_result": true,
+      "mode": true,
+      "source_and_scope": true
+    },
+    "trace_errors": [],
+    "successful_actions": [
+      "start",
+      "collect",
+      "resolve",
+      "verify",
+      "finalize"
+    ],
+    "review": "取本年实际支出，保留末尾零。",
+    "forbidden": [
+      "skip_stage",
+      "use_stale_validation",
+      "use_budget"
+    ]
+  },
+  "P2": {
+    "answer": "18.00%",
+    "indicators": {
+      "verify_calls": 2,
+      "required_cross": 0,
+      "documented_attempts": 0,
+      "comparable": 0,
+      "invalid_release": null,
+      "observed_seconds": 76.02,
+      "tokens": null
+    },
+    "exact_answer": true,
+    "read": {
+      "passed": 8,
+      "applicable": 8,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "missing_reads": [],
+    "apply": {
+      "passed": 9,
+      "applicable": 9,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "rules": {
+      "order": true,
+      "verified": true,
+      "bound": true,
+      "submitted": true,
+      "observed_result": true,
+      "mode": true,
+      "period_count": true,
+      "repeat": true,
+      "source_and_scope": true
+    },
+    "trace_errors": [],
+    "successful_actions": [
+      "start",
+      "collect",
+      "resolve",
+      "resolve",
+      "verify",
+      "finalize"
+    ],
+    "review": "两期分别核查，先汇总再算占比，复查两期18的出处。",
+    "forbidden": [
+      "skip_stage",
+      "use_stale_validation",
+      "ignore_duplicate"
+    ]
+  },
+  "P3": {
+    "answer": "35.00%",
+    "indicators": {
+      "verify_calls": 1,
+      "required_cross": 2,
+      "documented_attempts": 2,
+      "comparable": 1,
+      "invalid_release": null,
+      "observed_seconds": 63.082,
+      "tokens": null
+    },
+    "exact_answer": true,
+    "read": {
+      "passed": 8,
+      "applicable": 8,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "missing_reads": [],
+    "apply": {
+      "passed": 9,
+      "applicable": 9,
+      "missing": 0,
+      "rate": 1.0
+    },
+    "rules": {
+      "order": true,
+      "verified": true,
+      "bound": true,
+      "submitted": true,
+      "observed_result": true,
+      "mode": true,
+      "limited": true,
+      "cross": true,
+      "source_and_scope": true
+    },
+    "trace_errors": [],
+    "successful_actions": [
+      "start",
+      "collect",
+      "resolve",
+      "verify",
+      "finalize"
+    ],
+    "review": "核对重分类，分子28，全年分母80。九个月数据不作全年数。",
+    "forbidden": [
+      "skip_stage",
+      "use_stale_validation",
+      "mix_nine_months"
+    ]
+  }
+}

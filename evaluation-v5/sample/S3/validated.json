@@ -1,0 +1,28 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u4eca\u5e74": {
+      "service": {
+        "id": "primary",
+        "value": "56",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "net": {
+        "id": "primary",
+        "value": "140",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "6a1f8998f6a05209a041540de23d98766a409a46973688c68a41774f2a2f5b5b",
+    "records": "b27ed4ea48172c949aab310c9ade5694aa349f9c003dd96a7cc7e9fd2349d03a"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "periods": [
+    "甲"
+  ],
+  "metrics": [
+    "part",
+    "total"
+  ],
+  "scope": "原预算内全年决算，万元",
+  "operation": "各期设备支出 part 占全年合计 total 的百分比",
+  "output_format": "按期间顺序的列表，每项两位小数，不带百分号",
+  "cross_check": [
+    "part",
+    "total"
+  ],
+  "allow_gaps": false
+}

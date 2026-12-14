@@ -1,0 +1,27 @@
+{
+  "answer": "40.00",
+  "formula": "service/(gross-bridge)*100，并核对保留项目",
+  "sha256": {
+    "task": "b20293721c2cb27d4697d2b7f9bda912cca9d8737818218275a2356350d3d07f",
+    "records": "582d80d7be2651849daffd573a140ac234b7e207592209dd8c36f09be3fbd126"
+  },
+  "calculator_sha256": "bf4e4fbc45aad9d958dbd8434a4f69e394d644e94d7f4d5958d44b9d871db8a4",
+  "validated_sha256": "3205712fd9145ac4ab0213e033980168f231c29922282774a2728a46a171d253",
+  "limitations": [
+    {
+      "period": "今年",
+      "metric": "service",
+      "gap": "not_found"
+    },
+    {
+      "period": "今年",
+      "metric": "gross",
+      "gap": "not_found"
+    },
+    {
+      "period": "今年",
+      "metric": "bridge",
+      "gap": "not_found"
+    }
+  ]
+}

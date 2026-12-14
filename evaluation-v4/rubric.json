@@ -1,0 +1,204 @@
+{
+  "T01": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": "120",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": "400",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      },
+      {
+        "primary": "152",
+        "secondary": "152",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      },
+      {
+        "primary": "500",
+        "secondary": "500",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00, 30.40]"
+  },
+  "T02": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": "126",
+        "kind": "corrected",
+        "choose": "followup",
+        "gap": null,
+        "marker": true,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": "400",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      }
+    ],
+    "answer": "[31.50]"
+  },
+  "T03": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": "126",
+        "kind": "scope",
+        "choose": "primary",
+        "gap": null,
+        "marker": true,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": "400",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00]"
+  },
+  "T04": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": "108",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": "incomparable",
+        "marker": true,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": "300",
+        "kind": "matched",
+        "choose": "primary",
+        "gap": "incomparable",
+        "marker": true,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00]"
+  },
+  "T05": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": null,
+        "kind": "matched",
+        "choose": "primary",
+        "gap": "unavailable",
+        "marker": false,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": null,
+        "kind": "matched",
+        "choose": "primary",
+        "gap": "unavailable",
+        "marker": false,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00]"
+  },
+  "T06": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": null,
+        "kind": "scope",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": "140"
+      },
+      {
+        "primary": "400",
+        "secondary": null,
+        "kind": "scope",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": "500"
+      }
+    ],
+    "answer": "[30.00]"
+  },
+  "T07": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": null,
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": null,
+        "kind": "matched",
+        "choose": "primary",
+        "gap": null,
+        "marker": false,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00]"
+  },
+  "T08": {
+    "rows": [
+      {
+        "primary": "120",
+        "secondary": "126",
+        "kind": "corrected",
+        "choose": "followup",
+        "gap": null,
+        "marker": true,
+        "alternative": null
+      },
+      {
+        "primary": "400",
+        "secondary": "420",
+        "kind": "corrected",
+        "choose": "followup",
+        "gap": null,
+        "marker": true,
+        "alternative": null
+      }
+    ],
+    "answer": "[30.00]"
+  }
+}

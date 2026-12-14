@@ -1,0 +1,4 @@
+OfficeQA-Skill-Eval includes reward.py from Databricks OfficeQA, copyright 2025 Databricks, Inc.
+Upstream revision 7b9a3c154ef9fb40215bb67934afc43e6799de16.
+The upstream scoring file is distributed under Apache License 2.0. See LICENSE-APACHE.
+OfficeQA datasets are distributed by their publisher under separate terms.

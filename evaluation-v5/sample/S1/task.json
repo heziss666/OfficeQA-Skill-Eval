@@ -1,0 +1,17 @@
+{
+  "periods": [
+    "甲财年"
+  ],
+  "metrics": [
+    "training",
+    "total"
+  ],
+  "scope": "甲财年预算内支出，按最新同口径，将次年比较数据与当年报告核对",
+  "operation": "预算内培训支出占预算内总支出百分比",
+  "cross_check": [
+    "training",
+    "total"
+  ],
+  "allow_gaps": true,
+  "output_format": "第1项百分数保留两位，不带百分号，不能确认则为null，最终返回五项JSON列表"
+}

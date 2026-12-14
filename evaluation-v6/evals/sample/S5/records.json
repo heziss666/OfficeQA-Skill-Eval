@@ -1,0 +1,114 @@
+[
+  {
+    "period": "本期",
+    "metric": "expense",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "本期收支表 总计 支出",
+      "unit": "万元",
+      "value": "180"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S5材料目录",
+          "loc": "全目录及全部文件",
+          "query": "总支出及比较披露",
+          "result": "仅有本期.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "支出扣本金后等于126+26，利息3已含在日常项，保留工程支出"
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "receipt",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "本期收支表 总计 收入",
+      "unit": "万元",
+      "value": "200"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S5材料目录",
+          "loc": "全目录及全部文件",
+          "query": "总收入及比较披露",
+          "result": "仅有本期.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "收入扣本金后等于140+20，按本期分类保留专项融资收入"
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "paid",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "本期收支表 本金收付 支出",
+      "unit": "万元",
+      "value": "28"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S5材料目录",
+          "loc": "全目录及全部文件",
+          "query": "单列本金付出及比较披露",
+          "result": "仅有本期.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "单列本金付出仅扣一次"
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "received",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "本期收支表 本金收付 收入",
+      "unit": "万元",
+      "value": "40"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S5材料目录",
+          "loc": "全目录及全部文件",
+          "query": "单列本金收到及比较披露",
+          "result": "仅有本期.txt，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "单列本金流入仅扣一次"
+    }
+  }
+]

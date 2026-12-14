@@ -1,0 +1,21 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "本年": {
+      "actual": {
+        "id": "primary",
+        "value": "23.40",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "94af1ed9f2276b910828687a47bff16787adf50fc63c47c705d72198f32da584",
+    "records": "34805b17fedc666b830c813f7e7bc41ba87d10b60cd8d898d38a20b9186f0a11"
+  }
+}

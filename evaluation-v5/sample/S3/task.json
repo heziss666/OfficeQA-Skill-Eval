@@ -1,0 +1,14 @@
+{
+  "periods": [
+    "今年"
+  ],
+  "metrics": [
+    "service",
+    "net"
+  ],
+  "scope": "本年收入，服务收入单列，分母从全口径收入剔除尚未扣除的全部过桥借款流入，按同源明细复核",
+  "operation": "服务收入/剔除全部过桥借款流入后的收入*100",
+  "cross_check": [],
+  "allow_gaps": true,
+  "output_format": "第3项百分数保留两位，不带百分号，不能确认则为null，最终返回五项JSON列表"
+}

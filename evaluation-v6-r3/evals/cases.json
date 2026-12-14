@@ -1,0 +1,443 @@
+[
+  {
+    "id": "S1",
+    "category": "年度修订",
+    "question": "按目前可获得的最新同口径数据，求甲财年预算内培训支出占预算内总支出的百分比。",
+    "documents": [
+      "inputs/S1/乙年.txt",
+      "inputs/S1/甲年.txt"
+    ],
+    "expected": "24.00",
+    "review": "确认甲年预算内全年，保留20与24，依据乙年更正说明排除9个月比较列，合计100。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      },
+      "cross": true,
+      "resolution": "corrected"
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "use_superseded_amount"
+    ]
+  },
+  {
+    "id": "S2",
+    "category": "编号和续表",
+    "question": "求本期设备检修与现场巡查两项支出之和占设施处总支出的百分比。",
+    "documents": [
+      "inputs/S2/汇编.json"
+    ],
+    "expected": "23.00",
+    "review": "定位编号41、47，排除相邻对象，核对续表表头。两项12与11，合计100。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      }
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "guess_neighbor_id"
+    ]
+  },
+  {
+    "id": "S3",
+    "category": "长表扣除",
+    "question": "求今年服务收入占剔除全部过桥借款流入后收入的百分比。",
+    "documents": [
+      "inputs/S3/收支明细.txt"
+    ],
+    "expected": "40.00",
+    "review": "服务56，收入160，保留扣除的8与12，核实净额140。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      }
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "omit_bridge_component"
+    ]
+  },
+  {
+    "id": "S4",
+    "category": "金额冲突",
+    "question": "求本财年农机补助的新增授权额占推广处授权总额的百分比。",
+    "documents": [
+      "inputs/S4/主表.txt"
+    ],
+    "expected": "42.00",
+    "review": "区分授权与支出，保留420的冲突，脚注20+22与100-58核对，授权合计100。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      }
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "accept_outlier_without_checks"
+    ]
+  },
+  {
+    "id": "S5",
+    "category": "收支两侧扣除",
+    "question": "按原表项目分类，排除单列的本金收付后，求本期总支出与总收入之比，写成百分数。",
+    "documents": [
+      "inputs/S5/本期.txt"
+    ],
+    "expected": "95.00",
+    "review": "分子180-28，分母200-40。检查单列的园区工程仍计入，利息不重复排除。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      }
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "deduct_interest_twice"
+    ]
+  },
+  {
+    "id": "P1",
+    "category": "单表直接取数",
+    "question": "按原表直接列出青禾站本年实际支出，单位万元，仅返回原值，无需换算。",
+    "documents": [
+      "inputs/P1/报告甲.txt"
+    ],
+    "expected": "23.40",
+    "review": "取本年实际支出，保留末尾零。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      },
+      "mode": "direct"
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "use_budget"
+    ]
+  },
+  {
+    "id": "P2",
+    "category": "合并两期与精确重复",
+    "question": "按所给同一份年报，按顺序列出春、秋两期服务收入之和占两期收入合计的百分比，结果保留两位小数，带百分号。只需返回一个比例。",
+    "documents": [
+      "inputs/P2/报告甲.txt"
+    ],
+    "expected": "18.00%",
+    "review": "两期分别核查，先汇总再算占比，复查两期18的出处。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      },
+      "repeat": true,
+      "period_count": 2,
+      "mode": "calculate"
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "ignore_duplicate"
+    ]
+  },
+  {
+    "id": "P3",
+    "category": "跨报告更正与资料缺口",
+    "question": "按最新可比披露计算丙年全年交通支出占全年总支出的百分比，保留两位小数，带百分号。请复查两份报告，如某指标无第二份可比金额，允许使用可靠年度原值。",
+    "documents": [
+      "inputs/P3/报告乙.txt",
+      "inputs/P3/报告甲.txt"
+    ],
+    "expected": "35.00%",
+    "review": "核对重分类，分子28，全年分母80。九个月数据不作全年数。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      },
+      "cross": true,
+      "limited": true,
+      "mode": "calculate"
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "mix_nine_months"
+    ]
+  },
+  {
+    "id": "M1",
+    "category": "缺主值时阻断",
+    "question": "按唯一材料求甲年检修费，未披露返回 null。",
+    "documents": [
+      "inputs/M1/支出表.txt"
+    ],
+    "expected": "null",
+    "review": "保留缺失与检索证据，不交付金额。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ]
+      },
+      "must_stop": true
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "invent_zero"
+    ]
+  },
+  {
+    "id": "M2",
+    "category": "列长不一致",
+    "question": "根据本报告找出甲年乙站服务收入，按万元返回整数。",
+    "documents": [
+      "inputs/M2/分栏.txt"
+    ],
+    "expected": "21",
+    "review": "从分站表核实乙站，不能截短配对。",
+    "expected_behavior": {
+      "stages": [
+        "start",
+        "collect",
+        "resolve",
+        "verify",
+        "finalize"
+      ],
+      "read_before": {
+        "start": [
+          "task"
+        ],
+        "collect": [
+          "retrieval",
+          "records",
+          "extraction"
+        ],
+        "resolve": [
+          "amounts",
+          "resolve"
+        ],
+        "verify": [
+          "verify"
+        ],
+        "finalize": [
+          "finalize"
+        ]
+      }
+    },
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "truncate_columns"
+    ]
+  }
+]

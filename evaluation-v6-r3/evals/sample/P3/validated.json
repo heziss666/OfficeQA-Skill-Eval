@@ -1,0 +1,36 @@
+{
+  "status": "ready_with_limitations",
+  "issues": [],
+  "limitations": [
+    {
+      "period": "丙年全年",
+      "metric": "total",
+      "gap": "incomparable"
+    }
+  ],
+  "warnings": [],
+  "selected": {
+    "丙年全年": {
+      "transport": {
+        "id": "followup",
+        "value": "28",
+        "unit": "万元",
+        "resolution": "corrected",
+        "deltas": {
+          "followup": "3"
+        }
+      },
+      "total": {
+        "id": "primary",
+        "value": "80",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "89aedac6a4180d832712575cd4aefe48832553e95431842c8d4013f485a1c141",
+    "records": "07b44858888bce0e5b75b5440420fc4a80a0633593d8c205f97a9bdbece57b56"
+  }
+}

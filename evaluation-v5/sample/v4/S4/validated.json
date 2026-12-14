@@ -1,0 +1,52 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u672c\u8d22\u5e74": {
+      "\u4e13\u9879\u62e8\u6b3e": {
+        "id": "primary",
+        "value": "20",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u8ffd\u52a0": {
+        "id": "primary",
+        "value": "22",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u63a8\u5e7f\u5904\u6388\u6743\u603b\u989d": {
+        "id": "primary",
+        "value": "100",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u793a\u8303\u5de5\u7a0b\u65b0\u589e\u6388\u6743": {
+        "id": "primary",
+        "value": "58",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u519c\u673a\u8865\u52a9\u65b0\u589e\u6388\u6743\u989d": {
+        "id": "partsum",
+        "value": "42",
+        "unit": "\u4e07\u5143",
+        "resolution": "corrected",
+        "deltas": {
+          "partsum": "-378",
+          "residual": "-378"
+        }
+      }
+    }
+  },
+  "sha256": {
+    "task": "457c0f8db8956b61d449bdfe86ad587836289a81909730db705d8666fbd3b1ec",
+    "records": "e2118bfd0513dce6a60d36deb56919f4f634df9ae2c691845b0bb99b75706e72"
+  }
+}

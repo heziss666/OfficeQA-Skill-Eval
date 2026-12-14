@@ -1,0 +1,28 @@
+题号,题组,条件,判分,运行状态,是否续接,耗时秒,步骤,工具调用,加载财务Skill,读检索指南,读提取指南,读核验指南,核验命令步骤,四文件数量,重放通过,结果摘要及回复一致
+34,旧题,无 Skill,0,done,True,1137.42,63,70,False,False,False,False,,0,False,
+34,旧题,v4,0,done,False,563.46,29,31,True,False,False,False,,1,False,
+34,旧题,v5,0,done,False,515.92,36,40,True,True,True,True,31,4,True,True
+37,旧题,无 Skill,1,done,True,405.11,26,28,False,False,False,False,,0,False,
+37,旧题,v4,1,done,True,328.79,39,43,True,False,False,False,,1,False,
+37,旧题,v5,1,done,True,341.7,36,43,True,True,True,True,,1,False,
+11,旧题,无 Skill,1,done,False,568.37,46,45,False,False,False,False,,0,False,
+11,旧题,v4,1,done,False,528.88,58,77,True,False,False,False,,1,False,
+11,旧题,v5,1,done,False,841.64,69,72,True,True,True,True,,1,False,
+82,旧题,无 Skill,0,done,True,1473.86,61,62,False,False,False,False,,0,False,
+82,旧题,v4,0,done,True,1685.94,67,73,True,True,True,True,,1,False,
+82,旧题,v5,0,done,True,1060.31,40,57,True,True,True,True,,1,False,
+24,旧题,无 Skill,1,done,False,432.28,31,38,False,False,False,False,,0,False,
+24,旧题,v4,0,done,False,790.64,35,38,True,True,True,True,30,4,True,True
+24,旧题,v5,1,done,False,713.56,34,36,True,True,True,True,31,4,True,True
+52,新题,无 Skill,0,done,False,708.66,12,15,False,False,False,False,,0,False,
+52,新题,v4,0,done,False,1165.77,34,37,True,True,True,True,,1,False,
+52,新题,v5,0,done,False,743.6,30,39,True,True,True,True,27,4,True,False
+74,新题,无 Skill,0,done,True,757.23,37,38,False,False,False,False,,0,False,
+74,新题,v4,0,done,True,815.61,51,56,True,False,False,False,,1,False,
+74,新题,v5,0,done,True,539.1,34,39,True,True,True,True,32,4,True,True
+67,新题,无 Skill,0,done,True,505.63,44,44,False,False,False,False,,0,False,
+67,新题,v4,1,done,True,467.92,62,65,True,True,True,True,58,4,True,True
+67,新题,v5,1,done,True,480.5,45,51,True,True,True,True,,1,False,
+83,新题,无 Skill,0,done,True,687.54,40,41,False,False,False,False,,0,False,
+83,新题,v4,0,done,True,1101.39,51,55,True,True,True,True,,1,False,
+83,新题,v5,0,done,False,692.53,34,39,True,False,False,False,,1,False,

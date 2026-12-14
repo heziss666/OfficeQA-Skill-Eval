@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env*
+/data/
+/pilot/
+/ab-*/
+/dsh-*/
+/outputs/
+/work/
+/evaluation-v4/runs/
+*.zstd
+*.sqlite*
+*.db
+.credentials*

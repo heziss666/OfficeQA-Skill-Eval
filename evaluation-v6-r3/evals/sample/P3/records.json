@@ -1,0 +1,68 @@
+[
+  {
+    "period": "丙年全年",
+    "metric": "transport",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第5页 表一 实际支出 丙年全年交通",
+      "unit": "万元",
+      "value": "25"
+    },
+    "followup": {
+      "status": "found",
+      "doc": "报告乙.txt",
+      "loc": "第8页 表二 实际支出 丙年全年交通",
+      "unit": "万元",
+      "value": "28",
+      "marker": "*",
+      "note": "丙年全年有3万元交通费误列其他，已更正，全年总额未变。",
+      "checks": [
+        {
+          "trigger": "候选冲突",
+          "method": "对照丙、丁年报和脚注复算",
+          "loc": "甲第5页表一、乙第8页表二脚注*",
+          "observed": "甲交通25万元，乙更正为28万元，差额3万元",
+          "conclusion": "25+3=28，其他55-3=52，28+52=80，更正与全年合计相符。",
+          "status": "resolved"
+        }
+      ]
+    },
+    "selected_id": "followup",
+    "resolution": {
+      "type": "corrected",
+      "reason": "丁年报表二同为丙年全年实际支出，脚注明确原25万元漏计误列其他的3万元，采用已更正的28万元，不再加计。"
+    }
+  },
+  {
+    "period": "丙年全年",
+    "metric": "total",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第5页 表一 实际支出 丙年全年合计",
+      "unit": "万元",
+      "value": "80",
+      "note": "同表交通25万元加其他55万元等于全年合计80万元。"
+    },
+    "followup": {
+      "status": "incomparable",
+      "doc": "报告乙.txt",
+      "loc": "第8页 表二 丙年前九个月支出合计",
+      "unit": "万元",
+      "value": "63",
+      "note": "合计仅覆盖前九个月。表二交通脚注*说明全年总额未变，但没有重列全年总额数值。",
+      "searches": [
+        {
+          "doc": "报告乙.txt",
+          "loc": "第8页表二及附注、所给全文",
+          "query": "支出合计、全年总额、丙年全年",
+          "result": "仅列九个月合计63万元，全年总额未变，无其他披露。"
+        }
+      ]
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "丁年报表二合计63万元只涵盖前九个月，排除。脚注确认全年总额未变，丙年报全年合计80万元与分项相符，题面允许使用该可靠原值。"
+    }
+  }
+]

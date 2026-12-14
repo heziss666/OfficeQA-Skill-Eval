@@ -1,0 +1,117 @@
+[
+  {
+    "period": "本期",
+    "metric": "repairs",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "p3 id204 设施处 本期支出 41设备检修下首个小计",
+      "unit": "万元",
+      "value": "12"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S2材料目录",
+          "loc": "全目录及全部文件",
+          "query": "设备检修支出及比较披露",
+          "result": "仅有汇编.json，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "41父行空白，取42现场培训之前的41小计"
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "patrol",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "p4 continuation-A 设施处 续表首列本期支出 47小计",
+      "unit": "万元",
+      "value": "11",
+      "checks": [
+        {
+          "trigger": "换页换列",
+          "method": "分区复算",
+          "loc": "p3-4 47",
+          "observed": "东区6，西区5",
+          "conclusion": "续表首列11等于分区之和",
+          "status": "resolved"
+        }
+      ]
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S2材料目录",
+          "loc": "全目录及全部文件",
+          "query": "现场巡查支出及比较披露",
+          "result": "仅有汇编.json，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {
+      "districts": {
+        "doc": "汇编.json",
+        "loc": "p3-4 47分区合计",
+        "unit": "万元",
+        "value": "11",
+        "components": [
+          {
+            "doc": "汇编.json",
+            "loc": "p3 id204 设施处 本期支出 47东区",
+            "unit": "万元",
+            "value": "6"
+          },
+          {
+            "doc": "汇编.json",
+            "loc": "p4 continuation-A 设施处 续表首列本期支出 47西区",
+            "unit": "万元",
+            "value": "5"
+          }
+        ]
+      }
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "matched",
+      "reason": "47现场、巡查跨页小计含东西区，不重复计明细"
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "total",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "p4 continuation-A 设施处 续表首列本期支出 设施处合计",
+      "unit": "万元",
+      "value": "100"
+    },
+    "followup": {
+      "status": "not_found",
+      "note": "题面限定材料仅一份报告",
+      "searches": [
+        {
+          "doc": "S2材料目录",
+          "loc": "全目录及全部文件",
+          "query": "设施处总支出及比较披露",
+          "result": "仅有汇编.json，无其他独立披露"
+        }
+      ]
+    },
+    "alternatives": {},
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "设施处本期完整合计，12+31+11+46=100"
+    }
+  }
+]

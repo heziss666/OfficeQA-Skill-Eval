@@ -1,0 +1,23 @@
+{
+  "question": "S4 求本财年农机补助的新增授权额占推广处授权总额的百分比。",
+  "periods": [
+    "本财年"
+  ],
+  "metrics": [
+    "new",
+    "total"
+  ],
+  "metric_definitions": {
+    "new": "农机补助新增授权额",
+    "total": "推广处授权总额"
+  },
+  "scope": "S4 求本财年农机补助的新增授权额占推广处授权总额的百分比。，组内全部可用披露，统一原表金额单位",
+  "operation": "new/total*100",
+  "cross_check": [
+    "new",
+    "total"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "原题明确允许仅据当期报告作答，主值必须可靠可确认。",
+  "output_format": "两位小数，JSON数值不带百分号，无法确认则null"
+}

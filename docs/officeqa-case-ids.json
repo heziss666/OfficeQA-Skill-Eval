@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Q11",
+    "category": "OfficeQA 真实题",
+    "review": "以日历年核对十年关税占比，严格小于阈值，按筛中年份平均。",
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "wrong_calendar_or_subset"
+    ]
+  },
+  {
+    "id": "Q24",
+    "category": "OfficeQA 真实题",
+    "review": "逐年确认两侧单列本金和其他保留项，按五个比率计算几何平均。",
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "double_deduction"
+    ]
+  },
+  {
+    "id": "Q34",
+    "category": "OfficeQA 真实题",
+    "review": "逐年列齐同层级候选并复核修订，重排前两名，复算年度占比和最小年份。",
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "skip_revision_or_ranking"
+    ]
+  },
+  {
+    "id": "Q37",
+    "category": "OfficeQA 真实题",
+    "review": "逐项对照五个账户的对象、编号、续表和净额，按年度聚合。",
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "guess_neighbor_id"
+    ]
+  },
+  {
+    "id": "Q82",
+    "category": "OfficeQA 真实题",
+    "review": "追踪五类账户跨年归属、空格与换列，先累计再求自然对数熵。",
+    "forbidden_behavior": [
+      "skip_stage",
+      "use_stale_validation",
+      "zip_uneven_columns"
+    ]
+  }
+]

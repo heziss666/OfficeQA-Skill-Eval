@@ -1,0 +1,51 @@
+{
+  "status": "ready_with_limitations",
+  "issues": [],
+  "limitations": [
+    {
+      "period": "本期",
+      "metric": "repairs",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "patrol",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "total",
+      "gap": "not_found"
+    }
+  ],
+  "warnings": [],
+  "selected": {
+    "本期": {
+      "repairs": {
+        "id": "primary",
+        "value": "12",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "patrol": {
+        "id": "primary",
+        "value": "11",
+        "unit": "万元",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "total": {
+        "id": "primary",
+        "value": "100",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "7a02e97acaa89a095948875082850b7c2edc2da2be2ffd57ab96b48595fa6830",
+    "records": "2750aba819250ce600d246bf7cc8fe62027606d601a90bce8a9ef5c8c7188fb8"
+  }
+}

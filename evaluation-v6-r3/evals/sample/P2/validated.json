@@ -1,0 +1,64 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [
+    {
+      "id": "same_value:f3447eb58286afc05ee354ef98e5a33aa6e200efe63cafb1eabb7e6209545d47",
+      "same_value": [
+        "春期",
+        "秋期"
+      ],
+      "value": "18",
+      "metric": "service",
+      "sources": [
+        {
+          "doc": "报告甲.txt",
+          "loc": "第8页 表十一 春期 服务收入"
+        },
+        {
+          "doc": "报告甲.txt",
+          "loc": "第9页 表十一 秋期 服务收入"
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "春期": {
+      "service": {
+        "id": "primary",
+        "value": "18",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "total": {
+        "id": "primary",
+        "value": "90",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    },
+    "秋期": {
+      "service": {
+        "id": "primary",
+        "value": "18",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "total": {
+        "id": "primary",
+        "value": "110",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "feb43ed2f83f7b8de7d88d93c289345fcc155b5986d767334cced1ac5b272e1f",
+    "records": "133a0e48b7b28a62e0fb890e91929583b0ee92594b92971e9a89630f6927195c"
+  }
+}

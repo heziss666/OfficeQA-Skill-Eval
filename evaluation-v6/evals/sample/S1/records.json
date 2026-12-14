@@ -1,0 +1,50 @@
+[
+  {
+    "period": "甲财年",
+    "metric": "part",
+    "primary": {
+      "doc": "甲年.txt",
+      "loc": "p2 预算内支出 甲财年全年 培训",
+      "unit": "万元",
+      "value": "20"
+    },
+    "followup": {
+      "doc": "乙年.txt",
+      "loc": "p3 预算内支出表 甲财年全年 培训",
+      "unit": "万元",
+      "value": "24",
+      "marker": "*",
+      "note": "p5 甲年培训中4原计入材料，范围未变",
+      "status": "found"
+    },
+    "alternatives": {},
+    "selected_id": "followup",
+    "resolution": {
+      "type": "corrected",
+      "reason": "p5明确同口径更正，4从材料转入培训，排除9个月同期与含协作合并范围"
+    }
+  },
+  {
+    "period": "甲财年",
+    "metric": "total",
+    "primary": {
+      "doc": "甲年.txt",
+      "loc": "p2 预算内支出 甲财年全年 合计",
+      "unit": "万元",
+      "value": "100"
+    },
+    "followup": {
+      "doc": "乙年.txt",
+      "loc": "p3 预算内支出表 甲财年全年 合计",
+      "unit": "万元",
+      "value": "100",
+      "status": "found"
+    },
+    "alternatives": {},
+    "selected_id": "followup",
+    "resolution": {
+      "type": "matched",
+      "reason": "甲年预算内全年，重列后24+48+28=100，合计未变"
+    }
+  }
+]

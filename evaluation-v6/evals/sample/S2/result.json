@@ -1,0 +1,27 @@
+{
+  "answer": "23.00",
+  "formula": "(repairs+patrol)/total*100",
+  "sha256": {
+    "task": "7a02e97acaa89a095948875082850b7c2edc2da2be2ffd57ab96b48595fa6830",
+    "records": "2750aba819250ce600d246bf7cc8fe62027606d601a90bce8a9ef5c8c7188fb8"
+  },
+  "calculator_sha256": "df0f284e933e9d39fdac9614405589c745c95177f011ef775daf9f00375e358e",
+  "validated_sha256": "46e37a5e979e3a87f995e6bddfbc05f661ebb30ed508b2c6f978b43abe74a0c0",
+  "limitations": [
+    {
+      "period": "本期",
+      "metric": "repairs",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "patrol",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "total",
+      "gap": "not_found"
+    }
+  ]
+}

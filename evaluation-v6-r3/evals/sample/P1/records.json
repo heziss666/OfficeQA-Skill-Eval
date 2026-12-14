@@ -1,0 +1,17 @@
+[
+  {
+    "period": "本年",
+    "metric": "actual",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第6页 表九 青禾站行 本年实际支出列",
+      "unit": "万元",
+      "value": "23.40"
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "题目限定原表，青禾站年度决算表九第三列为本年实际支出，单位万元，第二列为预算故排除。"
+    }
+  }
+]

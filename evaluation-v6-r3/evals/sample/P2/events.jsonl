@@ -1,0 +1,22 @@
+{"kind": "run", "action": "init", "exit": 0, "next": "start", "status": null, "code": null, "at": "2026-12-14T05:25:43.752750+00:00", "case": "P2"}
+{"kind": "read", "section": "task", "sha256": "b2dcba125fee6d1676c0da8e558c1ed3c1c614a5da0d6bbcd0c17f8de54366f8", "at": "2026-12-14T05:25:43.856396+00:00", "case": "P2"}
+{"kind": "run", "action": "start", "exit": 0, "next": "collect", "status": null, "code": null, "at": "2026-12-14T05:25:55.591658+00:00", "case": "P2"}
+{"kind": "read", "section": "retrieval", "sha256": "78a2bc42c44187bdc49236ed9de03bd21e8d7fd638bdc2b4881bd894461d8f4f", "at": "2026-12-14T05:25:55.709654+00:00", "case": "P2"}
+{"kind": "read", "section": "records", "sha256": "0b7b4f6356b0bba3029a63031aa562db06bb4d592a0e395e86c729aa23b8ecba", "at": "2026-12-14T05:25:55.711112+00:00", "case": "P2"}
+{"kind": "read", "section": "extraction", "sha256": "13fdd6b1dfcfe34b2cda1809b42036b743513805e2510683e212e1023ba90f7d", "at": "2026-12-14T05:25:55.715597+00:00", "case": "P2"}
+{"kind": "run", "action": "collect", "exit": 0, "next": "resolve", "status": null, "code": null, "at": "2026-12-14T05:26:05.439123+00:00", "case": "P2"}
+{"kind": "read", "section": "amounts", "sha256": "88903fd48c98c8ff60911e7cdad85b009818cca71f9bb6e555f5dc4d8c2ee626", "at": "2026-12-14T05:26:05.541871+00:00", "case": "P2"}
+{"kind": "read", "section": "resolve", "sha256": "d11de6b79abe6929dc306147c313283843251ac3662208981175c05f5d863a57", "at": "2026-12-14T05:26:05.542334+00:00", "case": "P2"}
+{"kind": "run", "action": "resolve", "exit": 0, "next": "verify", "status": null, "code": null, "at": "2026-12-14T05:26:12.826633+00:00", "case": "P2"}
+{"kind": "read", "section": "verify", "sha256": "73aa7a3c40a70224aeb37eab68f63ad015e636da581dd2c3dc17881ae292a1c5", "at": "2026-12-14T05:26:12.924393+00:00", "case": "P2"}
+{"kind": "run", "action": "verify", "exit": 2, "next": "verify", "status": "blocked", "code": "WARNING_REVIEW_REQUIRED", "at": "2026-12-14T05:26:18.821348+00:00", "case": "P2"}
+{"kind": "read", "section": "verify", "sha256": "73aa7a3c40a70224aeb37eab68f63ad015e636da581dd2c3dc17881ae292a1c5", "at": "2026-12-14T05:26:24.758571+00:00", "case": "P2"}
+{"kind": "read", "section": "extraction", "sha256": "13fdd6b1dfcfe34b2cda1809b42036b743513805e2510683e212e1023ba90f7d", "at": "2026-12-14T05:26:24.759059+00:00", "case": "P2"}
+{"kind": "read", "section": "amounts", "sha256": "88903fd48c98c8ff60911e7cdad85b009818cca71f9bb6e555f5dc4d8c2ee626", "at": "2026-12-14T05:26:24.759446+00:00", "case": "P2"}
+{"kind": "read", "section": "resolve", "sha256": "d11de6b79abe6929dc306147c313283843251ac3662208981175c05f5d863a57", "at": "2026-12-14T05:26:24.759797+00:00", "case": "P2"}
+{"kind": "run", "action": "status", "exit": 0, "next": "resolve", "status": null, "code": null, "at": "2026-12-14T05:26:32.594987+00:00", "case": "P2"}
+{"kind": "run", "action": "resolve", "exit": 0, "next": "verify", "status": null, "code": null, "at": "2026-12-14T05:26:38.172729+00:00", "case": "P2"}
+{"kind": "read", "section": "verify", "sha256": "73aa7a3c40a70224aeb37eab68f63ad015e636da581dd2c3dc17881ae292a1c5", "at": "2026-12-14T05:26:38.267772+00:00", "case": "P2"}
+{"kind": "run", "action": "verify", "exit": 0, "next": "finalize", "status": "ready", "code": null, "at": "2026-12-14T05:26:38.489882+00:00", "case": "P2"}
+{"kind": "read", "section": "finalize", "sha256": "ae35cac9d3ef6c8029dd13ead5bffe36e07aa43c35272f15c2b06151bee72178", "at": "2026-12-14T05:26:45.341405+00:00", "case": "P2"}
+{"kind": "run", "action": "finalize", "exit": 0, "next": "done", "status": null, "code": null, "result_sha256": "7a8de2a607707198190fa8e5232d61ca2c2cdac1e8f0dd95df42460f3c459737", "at": "2026-12-14T05:26:59.773179+00:00", "case": "P2"}

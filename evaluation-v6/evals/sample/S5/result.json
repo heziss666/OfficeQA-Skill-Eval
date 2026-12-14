@@ -1,0 +1,32 @@
+{
+  "answer": "95.00",
+  "formula": "(expense-paid)/(receipt-received)*100，按原分类扣除单列本金，核对保留项目",
+  "sha256": {
+    "task": "2c3443e990dff542fa51a5ecc9f3ece39ee97ce96c2e0d80345391a4dc65b718",
+    "records": "bfdd2b99e1c9a3dd65cc75b3b484203f001e92fbceed3d7795c5f4e6fb90f127"
+  },
+  "calculator_sha256": "8d522cc12462d006291aaff0e42a6e6c9c35ddfcf55861b7ab393ffc2901f6e9",
+  "validated_sha256": "8bfae0715c61cb3f143dab79985a878518d6c06011674a2f4520d08f8e898534",
+  "limitations": [
+    {
+      "period": "本期",
+      "metric": "expense",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "receipt",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "paid",
+      "gap": "not_found"
+    },
+    {
+      "period": "本期",
+      "metric": "received",
+      "gap": "not_found"
+    }
+  ]
+}

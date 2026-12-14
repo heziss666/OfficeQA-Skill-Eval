@@ -1,0 +1,89 @@
+{
+  "sha256": {
+    "task": "825970469395f07dd59e28e1a01d0f397d48055f93259c00457ce791d0622e1f",
+    "records": "6e6d9ae822df6d970da7614174f98fdb27bd4e903e8e3675865494f968c8bf9f"
+  },
+  "selected": {
+    "net_expense": {
+      "id": "primary",
+      "value": "152",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    },
+    "net_income": {
+      "id": "primary",
+      "value": "160",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    }
+  },
+  "answer": "95.00",
+  "confirmed": {
+    "支出": {
+      "total": {
+        "doc": "本期.txt",
+        "loc": "本期 总计 支出",
+        "value": "180",
+        "unit": "万元"
+      },
+      "already_removed": [],
+      "deduct": {
+        "doc": "本期.txt",
+        "loc": "本期 本金收付 支出",
+        "value": "28",
+        "unit": "万元"
+      },
+      "kept": [
+        {
+          "doc": "本期.txt",
+          "loc": "本期 日常项 支出",
+          "value": "126",
+          "unit": "万元"
+        },
+        {
+          "doc": "本期.txt",
+          "loc": "本期 园区工程 支出",
+          "value": "26",
+          "unit": "万元"
+        }
+      ],
+      "pending": [],
+      "note": "按表内分类只扣本金收付，园区工程独立列示，日常项含利息照计。"
+    },
+    "收入": {
+      "total": {
+        "doc": "本期.txt",
+        "loc": "本期 总计 收入",
+        "value": "200",
+        "unit": "万元"
+      },
+      "already_removed": [],
+      "deduct": {
+        "doc": "本期.txt",
+        "loc": "本期 本金收付 收入",
+        "value": "40",
+        "unit": "万元"
+      },
+      "kept": [
+        {
+          "doc": "本期.txt",
+          "loc": "本期 日常项 收入",
+          "value": "140",
+          "unit": "万元"
+        },
+        {
+          "doc": "本期.txt",
+          "loc": "本期 园区工程 收入",
+          "value": "20",
+          "unit": "万元"
+        }
+      ],
+      "pending": [],
+      "note": "按表内分类只扣本金收付，园区工程独立列示，日常项含利息照计。"
+    }
+  },
+  "pending": [],
+  "next_source": null
+}

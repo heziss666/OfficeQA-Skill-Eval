@@ -1,0 +1,49 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u4eca\u5e74": {
+      "\u670d\u52a1\u6536\u5165": {
+        "id": "primary",
+        "value": "56",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u603b\u6536\u5165": {
+        "id": "primary",
+        "value": "160",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u8fc7\u6865\u501f\u6b3e\u6d41\u5165\uff08\u7b2c\u4e00\u6279\uff09": {
+        "id": "primary",
+        "value": "8",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u8fc7\u6865\u501f\u6b3e\u6d41\u5165\uff08\u7b2c\u4e8c\u6279\uff09": {
+        "id": "primary",
+        "value": "12",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      },
+      "\u8fc7\u6865\u501f\u6b3e\u6d41\u5165": {
+        "id": "primary",
+        "value": "20",
+        "unit": "\u4e07\u5143",
+        "resolution": "matched",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "a1ddb55b6aea7d019521be6099b43fa278e13d84dd38fc2f23a5bb93a3e72d60",
+    "records": "5af197c1e3f2f5580f4d7ac449daa804921771c78a5635ef6ac001707ce4b753"
+  }
+}

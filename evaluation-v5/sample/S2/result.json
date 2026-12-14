@@ -1,0 +1,35 @@
+{
+  "sha256": {
+    "task": "810c2e8c9634b6a295e43bcfff1d3511e8b9c7df054024b01e0474fc6f9e082c",
+    "records": "a7d596c4de64ffad965b60f2997d554efdb08bfcb5e6a55f061d3cc43fc94f0f"
+  },
+  "selected": {
+    "maintenance": {
+      "id": "primary",
+      "value": "12",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    },
+    "inspection": {
+      "id": "primary",
+      "value": "11",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    },
+    "total": {
+      "id": "primary",
+      "value": "100",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    }
+  },
+  "answer": "23.00",
+  "confirmed": {
+    "scope": "取41及47小计，42和56仅计入合计，47分区用于复核。"
+  },
+  "pending": [],
+  "next_source": null
+}

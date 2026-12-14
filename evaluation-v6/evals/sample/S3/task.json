@@ -1,0 +1,26 @@
+{
+  "question": "S3 求今年服务收入占剔除全部过桥借款流入后收入的百分比。",
+  "periods": [
+    "今年"
+  ],
+  "metrics": [
+    "service",
+    "gross",
+    "bridge"
+  ],
+  "metric_definitions": {
+    "service": "服务收入",
+    "gross": "总收入",
+    "bridge": "全部过桥借款流入"
+  },
+  "scope": "S3 求今年服务收入占剔除全部过桥借款流入后收入的百分比。，组内全部可用披露，统一原表金额单位",
+  "operation": "service/(gross-bridge)*100，并核对保留项目",
+  "cross_check": [
+    "service",
+    "gross",
+    "bridge"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "原题明确允许仅据当期报告作答，主值必须可靠可确认。",
+  "output_format": "两位小数，JSON数值不带百分号，无法确认则null"
+}

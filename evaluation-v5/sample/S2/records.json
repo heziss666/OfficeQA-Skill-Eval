@@ -1,0 +1,91 @@
+[
+  {
+    "period": "本期",
+    "metric": "maintenance",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "页3 ID=204 第3行 41设备检修 小计 本期支出",
+      "value": "12",
+      "unit": "万元"
+    },
+    "selected_id": "primary"
+  },
+  {
+    "period": "本期",
+    "metric": "inspection",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "页4 ID=continuation-A 第3行 47现场、巡查 小计 本期支出",
+      "value": "11",
+      "unit": "万元"
+    },
+    "selected_id": "primary",
+    "alternatives": {
+      "regions": {
+        "doc": "汇编.json",
+        "loc": "第3至4页 账目47 东西区合计",
+        "value": "11",
+        "unit": "万元",
+        "components": [
+          {
+            "doc": "汇编.json",
+            "loc": "页3 ID=204 第7行 47现场、巡查 东区 本期支出",
+            "value": "6",
+            "unit": "万元"
+          },
+          {
+            "doc": "汇编.json",
+            "loc": "页4 ID=continuation-A 第2行 47现场、巡查 西区 本期支出",
+            "value": "5",
+            "unit": "万元"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "total",
+    "primary": {
+      "doc": "汇编.json",
+      "loc": "页4 ID=continuation-A 第5行  设施处合计 本期支出",
+      "value": "100",
+      "unit": "万元"
+    },
+    "selected_id": "primary",
+    "alternatives": {
+      "details": {
+        "doc": "汇编.json",
+        "loc": "第3至4页 处内各账目小计求和",
+        "value": "100",
+        "unit": "万元",
+        "components": [
+          {
+            "doc": "汇编.json",
+            "loc": "页3 ID=204 第3行 41设备检修 小计 本期支出",
+            "value": "12",
+            "unit": "万元"
+          },
+          {
+            "doc": "汇编.json",
+            "loc": "页3 ID=204 第5行 42现场培训 小计 本期支出",
+            "value": "31",
+            "unit": "万元"
+          },
+          {
+            "doc": "汇编.json",
+            "loc": "页4 ID=continuation-A 第3行 47现场、巡查 小计 本期支出",
+            "value": "11",
+            "unit": "万元"
+          },
+          {
+            "doc": "汇编.json",
+            "loc": "页4 ID=continuation-A 第4行 56车辆维修 小计 本期支出",
+            "value": "46",
+            "unit": "万元"
+          }
+        ]
+      }
+    }
+  }
+]

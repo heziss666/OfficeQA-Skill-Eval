@@ -1,0 +1,104 @@
+[
+  {
+    "period": "春期",
+    "metric": "service",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第8页 表十一 春期 服务收入",
+      "unit": "万元",
+      "value": "18",
+      "marker": "第9页附注",
+      "note": "两期固定服务合约等额",
+      "checks": [
+        {
+          "trigger": "跨期精确重复",
+          "method": "对照两期原文及年报附注",
+          "loc": "表十一 第8、9页",
+          "observed": "春期与秋期服务收入均为18万元，各期合计分别90和110万元",
+          "conclusion": "两期固定服务合约等额，各保留当期原值",
+          "status": "resolved"
+        }
+      ]
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "按指定年报第8页 表十一 春期 服务收入直接取万元金额，附注确认两期固定服务合约等额。"
+    }
+  },
+  {
+    "period": "春期",
+    "metric": "total",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第8页 表十一 春期 收入合计",
+      "unit": "万元",
+      "value": "90"
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "按指定年报第8页 表十一 春期 收入合计直接取万元金额，完整保留该期收入合计，服务收入不再另计。"
+    }
+  },
+  {
+    "period": "秋期",
+    "metric": "service",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第9页 表十一 秋期 服务收入",
+      "unit": "万元",
+      "value": "18",
+      "marker": "第9页附注",
+      "note": "两期固定服务合约等额",
+      "checks": [
+        {
+          "trigger": "跨期精确重复",
+          "method": "对照两期原文及年报附注",
+          "loc": "表十一 第8、9页",
+          "observed": "春期与秋期服务收入均为18万元，各期合计分别90和110万元",
+          "conclusion": "两期固定服务合约等额，各保留当期原值",
+          "status": "resolved"
+        }
+      ]
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "按指定年报第9页 表十一 秋期 服务收入直接取万元金额，附注确认两期固定服务合约等额。"
+    },
+    "warning_reviews": [
+      {
+        "id": "same_value:f3447eb58286afc05ee354ef98e5a33aa6e200efe63cafb1eabb7e6209545d47",
+        "method": "source_review",
+        "status": "resolved",
+        "evidence": [
+          {
+            "doc": "报告甲.txt",
+            "loc": "第8页 表十一 春期 服务收入"
+          },
+          {
+            "doc": "报告甲.txt",
+            "loc": "第9页 表十一 秋期 服务收入"
+          }
+        ],
+        "reason": "复查第8页春期服务收入18万元及第9页秋期服务收入18万元。第9页附注说明两期固定服务合约等额，各期分别计入。"
+      }
+    ]
+  },
+  {
+    "period": "秋期",
+    "metric": "total",
+    "primary": {
+      "doc": "报告甲.txt",
+      "loc": "第9页 表十一 秋期 收入合计",
+      "unit": "万元",
+      "value": "110"
+    },
+    "selected_id": "primary",
+    "resolution": {
+      "type": "single_source",
+      "reason": "按指定年报第9页 表十一 秋期 收入合计直接取万元金额，完整保留该期收入合计，服务收入不再另计。"
+    }
+  }
+]

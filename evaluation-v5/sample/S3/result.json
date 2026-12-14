@@ -1,0 +1,53 @@
+{
+  "sha256": {
+    "task": "6a1f8998f6a05209a041540de23d98766a409a46973688c68a41774f2a2f5b5b",
+    "records": "b27ed4ea48172c949aab310c9ade5694aa349f9c003dd96a7cc7e9fd2349d03a"
+  },
+  "selected": {
+    "service": {
+      "id": "primary",
+      "value": "56",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    },
+    "net": {
+      "id": "primary",
+      "value": "140",
+      "unit": "万元",
+      "resolution": "matched",
+      "deltas": {}
+    }
+  },
+  "answer": "40.00",
+  "confirmed": {
+    "service": {
+      "doc": "收支明细.txt",
+      "loc": "第1行 今年服务收入",
+      "value": "56",
+      "unit": "万元"
+    },
+    "income": "160",
+    "already_removed": [],
+    "deduct": [
+      {
+        "doc": "收支明细.txt",
+        "loc": "附表2 第48行 过桥借款流入（第一批）",
+        "value": "-8",
+        "unit": "万元",
+        "raw": "8"
+      },
+      {
+        "doc": "收支明细.txt",
+        "loc": "附表2 第88行 过桥借款流入（第二批）",
+        "value": "-12",
+        "unit": "万元",
+        "raw": "12"
+      }
+    ],
+    "retained": "服务、其他来源01至84",
+    "pending": []
+  },
+  "pending": [],
+  "next_source": null
+}

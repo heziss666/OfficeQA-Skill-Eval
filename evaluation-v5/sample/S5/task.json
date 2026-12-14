@@ -1,0 +1,14 @@
+{
+  "periods": [
+    "本期"
+  ],
+  "metrics": [
+    "net_expense",
+    "net_income"
+  ],
+  "scope": "按原表分类排除两侧单列本金，保留利息等其他收支，用原表明细检查扣除范围",
+  "operation": "扣除单列本金支出的总支出/扣除单列本金收入的总收入*100",
+  "cross_check": [],
+  "allow_gaps": true,
+  "output_format": "第5项百分数保留两位，不带百分号，不能确认则为null，最终返回五项JSON列表"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "ready",
+  "issues": [],
+  "limitations": [],
+  "warnings": [],
+  "selected": {
+    "\u7532\u8d22\u5e74": {
+      "\u57f9\u8bad\u652f\u51fa": {
+        "id": "followup",
+        "value": "24",
+        "unit": "\u4e07\u5143",
+        "resolution": "corrected",
+        "deltas": {
+          "merged": "10",
+          "partial": "-5",
+          "followup": "4"
+        }
+      },
+      "\u603b\u652f\u51fa": {
+        "id": "followup",
+        "value": "100",
+        "unit": "\u4e07\u5143",
+        "resolution": "scope",
+        "deltas": {
+          "merged": "60",
+          "partial": "-24"
+        }
+      }
+    }
+  },
+  "sha256": {
+    "task": "1171150e035151d618e7bb3cd0505d3c7aafc6dbcfa965f3ee4824bff1a0fff7",
+    "records": "746cac61dbf9925b84cc17c168e0d82b241560bb685f110f0b8b41ccbed353f7"
+  }
+}

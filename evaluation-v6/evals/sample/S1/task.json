@@ -1,0 +1,23 @@
+{
+  "question": "S1 按目前可获得的最新同口径数据，求甲财年预算内培训支出占预算内总支出的百分比。",
+  "periods": [
+    "甲财年"
+  ],
+  "metrics": [
+    "part",
+    "total"
+  ],
+  "metric_definitions": {
+    "part": "预算内培训支出",
+    "total": "预算内总支出"
+  },
+  "scope": "S1 按目前可获得的最新同口径数据，求甲财年预算内培训支出占预算内总支出的百分比。，组内全部可用披露，统一原表金额单位",
+  "operation": "按最新同口径数据 part/total*100",
+  "cross_check": [
+    "part",
+    "total"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "原题明确允许仅据当期报告作答，主值必须可靠可确认。",
+  "output_format": "两位小数，JSON数值不带百分号，无法确认则null"
+}

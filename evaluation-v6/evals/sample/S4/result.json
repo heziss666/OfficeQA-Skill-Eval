@@ -1,0 +1,22 @@
+{
+  "answer": "42.00",
+  "formula": "new/total*100",
+  "sha256": {
+    "task": "6730106934fa2385556315e704ad287e10128715d9e31cccd59811d59a735f4e",
+    "records": "0284ce78b4732a2c53e3f507975347688be5b3411ea4690a6902c84a457066af"
+  },
+  "calculator_sha256": "8f9b57400339903c6564c7ebe1684abd135168dd097596adaeaa8a9baa369bb8",
+  "validated_sha256": "15df136fe68739d27c1940465c3cd4e3eba9ea662a24f2b2de3e6abe84767bc3",
+  "limitations": [
+    {
+      "period": "本财年",
+      "metric": "new",
+      "gap": "not_found"
+    },
+    {
+      "period": "本财年",
+      "metric": "total",
+      "gap": "not_found"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "ready_with_limitations",
+  "issues": [],
+  "limitations": [
+    {
+      "period": "今年",
+      "metric": "service",
+      "gap": "not_found"
+    },
+    {
+      "period": "今年",
+      "metric": "gross",
+      "gap": "not_found"
+    },
+    {
+      "period": "今年",
+      "metric": "bridge",
+      "gap": "not_found"
+    }
+  ],
+  "warnings": [],
+  "selected": {
+    "今年": {
+      "service": {
+        "id": "primary",
+        "value": "56",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "gross": {
+        "id": "primary",
+        "value": "160",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      },
+      "bridge": {
+        "id": "primary",
+        "value": "20",
+        "unit": "万元",
+        "resolution": "single_source",
+        "deltas": {}
+      }
+    }
+  },
+  "sha256": {
+    "task": "b20293721c2cb27d4697d2b7f9bda912cca9d8737818218275a2356350d3d07f",
+    "records": "582d80d7be2651849daffd573a140ac234b7e207592209dd8c36f09be3fbd126"
+  }
+}

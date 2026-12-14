@@ -1,0 +1,29 @@
+{
+  "question": "S5 按原表项目分类，排除单列的本金收付后，求本期总支出与总收入之比，写成百分数。",
+  "periods": [
+    "本期"
+  ],
+  "metrics": [
+    "expense",
+    "receipt",
+    "paid",
+    "received"
+  ],
+  "metric_definitions": {
+    "expense": "总支出",
+    "receipt": "总收入",
+    "paid": "单列本金付出",
+    "received": "单列本金收到"
+  },
+  "scope": "S5 按原表项目分类，排除单列的本金收付后，求本期总支出与总收入之比，写成百分数。，组内全部可用披露，统一原表金额单位",
+  "operation": "(expense-paid)/(receipt-received)*100，按原分类扣除单列本金，核对保留项目",
+  "cross_check": [
+    "expense",
+    "receipt",
+    "paid",
+    "received"
+  ],
+  "allow_gaps": true,
+  "gap_reason": "原题明确允许仅据当期报告作答，主值必须可靠可确认。",
+  "output_format": "两位小数，JSON数值不带百分号，无法确认则null"
+}

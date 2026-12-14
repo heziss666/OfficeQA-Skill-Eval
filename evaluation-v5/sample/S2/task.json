@@ -1,0 +1,15 @@
+{
+  "periods": [
+    "本期"
+  ],
+  "metrics": [
+    "maintenance",
+    "inspection",
+    "total"
+  ],
+  "scope": "设施处本期实际支出，核对同表部门、两项明细和总支出",
+  "operation": "(设备检修+现场巡查)/设施处总支出*100",
+  "cross_check": [],
+  "allow_gaps": true,
+  "output_format": "第2项百分数保留两位，不带百分号，不能确认则为null，最终返回五项JSON列表"
+}

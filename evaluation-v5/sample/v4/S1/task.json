@@ -1,0 +1,17 @@
+{
+  "periods": [
+    "甲财年"
+  ],
+  "metrics": [
+    "培训支出",
+    "总支出"
+  ],
+  "scope": "预算内支出，采最新同口径披露",
+  "operation": "预算内培训支出/预算内总支出",
+  "cross_check": [
+    "培训支出",
+    "总支出"
+  ],
+  "allow_gaps": true,
+  "output_format": "百分数，保留两位小数，无法确认时为null，按题号列于JSON列表"
+}

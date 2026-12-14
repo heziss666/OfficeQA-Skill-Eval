@@ -1,0 +1,100 @@
+[
+  {
+    "period": "本期",
+    "metric": "net_expense",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "支出总计减本金收付",
+      "value": "152",
+      "unit": "万元",
+      "components": [
+        {
+          "doc": "本期.txt",
+          "loc": "本期 总计 支出",
+          "value": "180",
+          "unit": "万元"
+        },
+        {
+          "doc": "本期.txt",
+          "loc": "本期 本金收付 支出",
+          "value": "-28",
+          "unit": "万元",
+          "raw": "28"
+        }
+      ]
+    },
+    "selected_id": "primary",
+    "alternatives": {
+      "kept": {
+        "doc": "本期.txt",
+        "loc": "支出日常项加园区工程",
+        "value": "152",
+        "unit": "万元",
+        "components": [
+          {
+            "doc": "本期.txt",
+            "loc": "本期 日常项 支出",
+            "value": "126",
+            "unit": "万元"
+          },
+          {
+            "doc": "本期.txt",
+            "loc": "本期 园区工程 支出",
+            "value": "26",
+            "unit": "万元"
+          }
+        ],
+        "note": "附注：园区工程本期独立列示，收入来自专项融资，支出是材料、人工。上期并入日常项。"
+      }
+    }
+  },
+  {
+    "period": "本期",
+    "metric": "net_income",
+    "primary": {
+      "doc": "本期.txt",
+      "loc": "收入总计减本金收付",
+      "value": "160",
+      "unit": "万元",
+      "components": [
+        {
+          "doc": "本期.txt",
+          "loc": "本期 总计 收入",
+          "value": "200",
+          "unit": "万元"
+        },
+        {
+          "doc": "本期.txt",
+          "loc": "本期 本金收付 收入",
+          "value": "-40",
+          "unit": "万元",
+          "raw": "40"
+        }
+      ]
+    },
+    "selected_id": "primary",
+    "alternatives": {
+      "kept": {
+        "doc": "本期.txt",
+        "loc": "收入日常项加园区工程",
+        "value": "160",
+        "unit": "万元",
+        "components": [
+          {
+            "doc": "本期.txt",
+            "loc": "本期 日常项 收入",
+            "value": "140",
+            "unit": "万元"
+          },
+          {
+            "doc": "本期.txt",
+            "loc": "本期 园区工程 收入",
+            "value": "20",
+            "unit": "万元"
+          }
+        ],
+        "note": "附注：园区工程本期独立列示，收入来自专项融资，支出是材料、人工。上期并入日常项。"
+      }
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "period": "今年",
+    "metric": "服务收入",
+    "primary": {
+      "doc": "S3/收支明细.txt",
+      "loc": "第1行 服务收入",
+      "value": "56",
+      "unit": "万元"
+    },
+    "selected_id": "primary"
+  },
+  {
+    "period": "今年",
+    "metric": "总收入",
+    "primary": {
+      "doc": "S3/收支明细.txt",
+      "loc": "第1行 今年收入总额",
+      "value": "160",
+      "unit": "万元"
+    },
+    "selected_id": "primary"
+  },
+  {
+    "period": "今年",
+    "metric": "过桥借款流入（第一批）",
+    "primary": {
+      "doc": "S3/收支明细.txt",
+      "loc": "附表2 第48行 过桥借款流入（第一批）",
+      "value": "8",
+      "unit": "万元",
+      "note": "附注：本期无其他过桥借款。"
+    },
+    "selected_id": "primary"
+  },
+  {
+    "period": "今年",
+    "metric": "过桥借款流入（第二批）",
+    "primary": {
+      "doc": "S3/收支明细.txt",
+      "loc": "附表2 第88行 过桥借款流入（第二批）",
+      "value": "12",
+      "unit": "万元",
+      "note": "附注：本期无其他过桥借款。"
+    },
+    "selected_id": "primary"
+  },
+  {
+    "period": "今年",
+    "metric": "过桥借款流入",
+    "primary": {
+      "doc": "S3/收支明细.txt",
+      "loc": "附表2 第一批与第二批合计，末行附注",
+      "value": "20",
+      "unit": "万元",
+      "note": "附注：本期无其他过桥借款。",
+      "raw": [
+        {
+          "doc": "S3/收支明细.txt",
+          "loc": "附表2 第48行 过桥借款流入（第一批）",
+          "value": "8",
+          "unit": "万元",
+          "note": "附注：本期无其他过桥借款。"
+        },
+        {
+          "doc": "S3/收支明细.txt",
+          "loc": "附表2 第88行 过桥借款流入（第二批）",
+          "value": "12",
+          "unit": "万元",
+          "note": "附注：本期无其他过桥借款。"
+        }
+      ]
+    },
+    "selected_id": "primary"
+  }
+]

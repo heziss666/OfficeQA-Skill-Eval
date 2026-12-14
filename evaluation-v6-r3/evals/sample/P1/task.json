@@ -1,0 +1,21 @@
+{
+  "question": "按原表直接列出青禾站本年实际支出，单位万元，仅返回原值，无需换算。",
+  "mode": "direct",
+  "periods": [
+    "本年"
+  ],
+  "metrics": [
+    "actual"
+  ],
+  "metric_definitions": {
+    "actual": "青禾站本年实际支出"
+  },
+  "scope": "报告甲表九，青禾站本年决算，万元",
+  "operation": "直接取原表本年实际支出，排除预算，不换算",
+  "cross_check": [],
+  "exemptions": {
+    "actual": "题面限定原表原值，仅提供本份报告"
+  },
+  "allow_gaps": false,
+  "output_format": "仅返回原值，保留原表小数位"
+}
