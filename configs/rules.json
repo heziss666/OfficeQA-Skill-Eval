@@ -1,0 +1,110 @@
+{
+  "P1": {
+    "target": "任务理解",
+    "applies": "可识别操作数",
+    "pass": "总额及排除项符合任务口径",
+    "fail": "操作数可证违反范围",
+    "evidence": "配对金额和计算式",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P2": {
+    "target": "资料检索",
+    "applies": "有任务参考表",
+    "pass": "工具返回含覆盖所有期间的相关单元格",
+    "fail": "证实来源与任务无关",
+    "evidence": "原始表格片段",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P3": {
+    "target": "数据提取",
+    "applies": "存在带期间的最终输入",
+    "pass": "期间集合一致",
+    "fail": "期间缺失或多余",
+    "evidence": "年度输入",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P4": {
+    "target": "数据提取",
+    "applies": "同期间同单位可比",
+    "pass": "年度净额全部一致",
+    "fail": "至少一笔不符",
+    "evidence": "已核实年度值及实际采用金额",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P5": {
+    "target": "数据核验",
+    "applies": "可比总额及明细",
+    "pass": "可见逐期合计复算",
+    "fail": "明示冲突未经处理",
+    "evidence": "工具复算输出",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P6": {
+    "target": "推理计算",
+    "applies": "可复现局部计算",
+    "pass": "截尾数、精度和实际输入复算一致",
+    "fail": "局部算法或舍入不符",
+    "evidence": "原计算和重放 A/C",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "P7": {
+    "target": "结果交付",
+    "applies": "数值交付及计算输出可读",
+    "pass": "与计算结果一致",
+    "fail": "提交值偏离计算结果",
+    "evidence": "最终文本及计算返回",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "S1": {
+    "target": "读取核验指南",
+    "applies": "复杂取数任务",
+    "pass": "观察到读取核验指南",
+    "fail": "完整记录证明未读",
+    "evidence": "文件读取结果",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "S2": {
+    "target": "跨来源复查",
+    "applies": "有独立可比来源且条款适用",
+    "pass": "记录及观察支持跨来源取数",
+    "fail": "可证不当豁免或漏查",
+    "evidence": "复查记录及工具输出",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "S3": {
+    "target": "程序核验",
+    "applies": "需要核验的计算任务",
+    "pass": "调用且返回就绪",
+    "fail": "明确未通过或可证直接绕过",
+    "evidence": "命令和返回",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "S4": {
+    "target": "执行顺序",
+    "applies": "多阶段计算",
+    "pass": "核验成功在最终计算前，r3 逐题执行",
+    "fail": "先跨题试算后补录或绕过",
+    "evidence": "阶段顺序及调用",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  },
+  "S5": {
+    "target": "使用核验结果",
+    "applies": "要求读取已选金额",
+    "pass": "摘要、计算及输入关联",
+    "fail": "计算程序独立重建数值",
+    "evidence": "计算脚本、摘要和产物",
+    "method": "rule+evidence",
+    "unknown": "证据不足保留 UNKNOWN，明确不适用为 N/A"
+  }
+}

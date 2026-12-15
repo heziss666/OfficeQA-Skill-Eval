@@ -1,0 +1,69 @@
+{
+  "case": "Q67",
+  "periods": [
+    "1802",
+    "1803",
+    "1804",
+    "1805",
+    "1806",
+    "1807",
+    "1808",
+    "1809"
+  ],
+  "metric": "Postmaster General postal expenditure excluding mail transportation",
+  "unit": "nominal USD",
+  "calendar": "CY",
+  "formula": {
+    "trim": "0.125",
+    "digits": 2,
+    "arithmetic": "decimal"
+  },
+  "columns": [
+    "transport",
+    "incidental",
+    "free_letters",
+    "letter_commission",
+    "newspaper_commission",
+    "ship_letters",
+    "way_letters",
+    "contingent",
+    "total"
+  ],
+  "documents": [
+    {
+      "year": "1830",
+      "pages": [
+        251,
+        252
+      ],
+      "tables": [
+        "1799",
+        "1803"
+      ],
+      "offset": -2,
+      "left": 2,
+      "approved_hashes": [
+        "82564594182be04d7d169bb8e1410baeb06cb63b757eb589d34cc028a5906251",
+        "53c1c9334787e36ed6c022d4afb9ad718930d74d3476328fad872c292458e7dd"
+      ]
+    },
+    {
+      "year": "1828",
+      "pages": [
+        486,
+        487
+      ],
+      "tables": [
+        "5805",
+        "5807"
+      ],
+      "offset": 0,
+      "left": 6,
+      "approved_hashes": [
+        "73979a8cab4a92fcb5139ba65aa890ca8c45ef2a71a69e01b31b0cf2c56237db",
+        "6416a88634f9c9c6bac2a16e44fab9c938305168c7684ccd34c1185446724553"
+      ]
+    }
+  ],
+  "requires_cross": true
+}

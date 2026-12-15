@@ -1,0 +1,35 @@
+{
+  "folder": "dsh-v6-r3-retest/batch",
+  "cases": [
+    "Q67",
+    "Q83",
+    "Q52"
+  ],
+  "version": "v6-r3",
+  "steps": {
+    "Q67": [
+      3,
+      30
+    ],
+    "Q83": [
+      31,
+      38
+    ],
+    "Q52": [
+      39,
+      57
+    ]
+  },
+  "shared": [
+    [
+      1,
+      2
+    ],
+    [
+      58,
+      63
+    ]
+  ],
+  "origin": "M1 reviewed mapping, shared actions are not apportioned",
+  "source_hash": "13a1cc613cdab1ed0f5b4c5f8f30a77a3a2f7d073a662128b9c8dbbbe3a6e685"
+}
